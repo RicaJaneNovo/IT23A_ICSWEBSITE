@@ -1,32 +1,50 @@
+// =============================
 // LOAD USER INFO
+// =============================
 const currentUser = localStorage.getItem("currentUser");
 if (!currentUser) {
-    window.location.href = "index.html"; // Not logged in
+    window.location.href = "index.html"; // Redirect if not logged in
 }
 
 const user = JSON.parse(localStorage.getItem(currentUser));
 
-// SHOW user data
+// SHOW logged in user data
 document.getElementById("profileUser").textContent = user.username;
 document.getElementById("profileEmail").textContent = user.email;
 
-// SHOW Last Login
+// SHOW Last Login Time
 document.getElementById("lastLogin").textContent = new Date().toLocaleString();
 
-// PAGE SWITCHING
-function showPage(page) {
-    document.getElementById("dashboardPage").style.display = "none";
-    document.getElementById("profilePage").style.display = "none";
-    document.getElementById("activityPage").style.display = "none";
 
+// =============================
+// PAGE SWITCHING
+// =============================
+function showPage(page) {
+    // Hide all pages
+    document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+
+    // Show selected page
     document.getElementById(page + "Page").style.display = "block";
+
+    // Set page title
     document.getElementById("pageTitle").innerText =
         page.charAt(0).toUpperCase() + page.slice(1);
-    
+
+    // Add to activity logs
     addLog(page + " page opened");
+
+    // Trigger achievements
+    if (page === "profile") unlockAchievement("profile1");
+    if (page === "activity") unlockAchievement("activity1");
+    if (page === "achievements") unlockAchievement("achievement1");
+
+    loadAchievements();
 }
 
-// ACTIVITY LOGS
+
+// =============================
+// ACTIVITY LOG SYSTEM
+// =============================
 function addLog(text) {
     let logs = JSON.parse(localStorage.getItem("logs")) || [];
     logs.push(text + " — " + new Date().toLocaleTimeString());
@@ -46,27 +64,36 @@ function loadLogs() {
     });
 }
 
-   function showPage(page) {
-    document.querySelectorAll(".page").forEach(p => p.style.display = "none");
-
-    document.getElementById(page + "Page").style.display = "block";
-    document.getElementById("pageTitle").innerText =
-        page.charAt(0).toUpperCase() + page.slice(1);
-
-    addLog(page + " page opened");
-
-    if (page === "profile") unlockAchievement("profile1");
-    if (page === "activity") unlockAchievement("activity1");
-    if (page === "achievements") unlockAchievement("achievement1");
-
-    loadAchievements();
-}
+loadLogs(); // Load logs on page load
 
 
-loadLogs();
-
-
+// =============================
+// LOGOUT
+// =============================
 function logout() {
     localStorage.removeItem("currentUser");
     window.location.href = "index.html";
+}
+
+
+// =============================
+// SCROLL TO TOP BUTTON SYSTEM
+// (MERGED + CLEANED VERSION)
+// =============================
+window.onscroll = function () {
+    let btn = document.getElementById("scrollTopBtn");
+
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+// Smooth scroll to top function
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 }
