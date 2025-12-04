@@ -46,9 +46,25 @@ function loadLogs() {
     });
 }
 
+    function showPage(page) {
+    document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+
+    document.getElementById(page + "Page").style.display = "block";
+    document.getElementById("pageTitle").innerText =
+        page.charAt(0).toUpperCase() + page.slice(1);
+
+    addLog(page + " page opened");
+
+    if (page === "profile") unlockAchievement("profile1");
+    if (page === "activity") unlockAchievement("activity1");
+    if (page === "achievements") unlockAchievement("achievement1");
+
+    loadAchievements();
+}
+
 loadLogs();
 
-// LOGOUT
+
 function logout() {
     localStorage.removeItem("currentUser");
     window.location.href = "index.html";

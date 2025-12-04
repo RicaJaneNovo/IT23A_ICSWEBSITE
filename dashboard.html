@@ -14,6 +14,15 @@
         <ul>
             <li class="active">Dashboard</li>
             <li onclick="showPage('profile')">My Profile</li>
+            <li onclick="showPage('First Year Instructor')">First Year Instructor</li>
+            <li onclick="showPage('Second Year Instructor')">Second Year Instructor</li>
+            <li onclick="showPage('Third Year Instructor')">Third Year Instructor</li>
+            <li onclick="showPage('Fourth Year Instructor')">Fourth Year Instructor</li>
+            <li onclick="showPage('faculties')">Faculties</li>
+            <li onclick="showPage('head')">Program Head</li>
+            <li onclick="showPage('Achievements')">Achievements</li>
+            <li onclick="showPage('logo')">Logo</li>
+            <li onclick="showPage('about')">About</li>
             <li onclick="showPage('activity')">Activity Logs</li>
             <li onclick="logout()">Logout</li>
         </ul>
@@ -23,7 +32,7 @@
         <h1 id="pageTitle">Dashboard</h1>
 
         <div id="dashboardPage" class="page">
-            <p>Welcome to your Information Technology Dashboard.</p>
+            <p>Welcome to ICS Information Technology.</p>
             <div class="cards">
                 <div class="card">System Status: <span>Online</span></div>
                 <div class="card">User Security: <span>Protected</span></div>
@@ -41,6 +50,60 @@
             <h2>Activity Logs</h2>
             <ul id="logsList"></ul>
         </div>
+        
+     <!-- First Year -->
+<div id="firstYearPage" class="page" style="display:none;">
+    <h2>First Year Instructor</h2>
+    <p>Information about First Year instructors goes here.</p>
+</div>
+
+<!-- Second Year -->
+<div id="secondYearPage" class="page" style="display:none;">
+    <h2>Second Year Instructor</h2>
+    <p>Information about Second Year instructors goes here.</p>
+</div>
+
+<!-- Third Year -->
+<div id="thirdYearPage" class="page" style="display:none;">
+    <h2>Third Year Instructor</h2>
+    <p>Information about Third Year instructors goes here.</p>
+</div>
+
+<!-- Fourth Year -->
+<div id="fourthYearPage" class="page" style="display:none;">
+    <h2>Fourth Year Instructor</h2>
+    <p>Information about Fourth Year instructors goes here.</p>
+</div>
+
+<!-- Faculties -->
+<div id="facultiesPage" class="page" style="display:none;">
+    <h2>Faculties</h2>
+    <p>List of all IT Faculty members.</p>
+</div>
+
+<!-- Program Head -->
+<div id="headPage" class="page" style="display:none;">
+    <h2>Program Head</h2>
+    <p>Details of the IT Program Head.</p>
+</div>
+
+<!-- Achievements (already added earlier) -->
+<div id="achievementsPage" class="page" style="display:none;">
+    <h2>Achievements</h2>
+    <div id="achievementsList" class="achievements"></div>
+</div>
+
+<!-- Logo -->
+     <div id="logoPage" class="page" style="display:none;">
+    <h2>Department Logo</h2>
+    <p>You can insert your official logo here.</p>
+     </div>
+
+<!-- About -->
+    <div id="aboutPage" class="page" style="display:none;">
+    <h2>About This System</h2>
+    <p>This is an IT Student Portal Dashboard built using HTML, CSS, and JavaScript.</p>
+    </div>
 
     </div>
 
