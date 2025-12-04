@@ -26,6 +26,30 @@ body {
     padding: 0;
 }
 
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.logo-container img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.logo-description {
+    text-align: center;
+    font-size: 16px;
+    margin-top: 10px;
+    color: var(--text-color);
+}
+
 .sidebar ul li {
     padding: 12px;
     margin-bottom: 10px;

@@ -12,20 +12,24 @@
         <h2>IT Portal</h2>
 
         <ul>
-            <li class="active">Dashboard</li>
-            <li onclick="showPage('profile')">My Profile</li>
-            <li onclick="showPage('First Year Instructor')">First Year Instructor</li>
-            <li onclick="showPage('Second Year Instructor')">Second Year Instructor</li>
-            <li onclick="showPage('Third Year Instructor')">Third Year Instructor</li>
-            <li onclick="showPage('Fourth Year Instructor')">Fourth Year Instructor</li>
-            <li onclick="showPage('faculties')">Faculties</li>
-            <li onclick="showPage('head')">Program Head</li>
-            <li onclick="showPage('Achievements')">Achievements</li>
-            <li onclick="showPage('logo')">Logo</li>
-            <li onclick="showPage('about')">About</li>
-            <li onclick="showPage('activity')">Activity Logs</li>
-            <li onclick="logout()">Logout</li>
-        </ul>
+    <li onclick="showPage('dashboard')"><i>📊</i> Dashboard</li>
+    <li onclick="showPage('profile')"><i>👤</i> My Profile</li>
+    <li onclick="showPage('activity')"><i>📜</i> Activity Logs</li>
+
+    <li onclick="showPage('firstYear')"><i>🎓</i> First Year Instructor</li>
+    <li onclick="showPage('secondYear')"><i>🎓</i> Second Year Instructor</li>
+    <li onclick="showPage('thirdYear')"><i>🎓</i> Third Year Instructor</li>
+    <li onclick="showPage('fourthYear')"><i>🎓</i> Fourth Year Instructor</li>
+
+    <li onclick="showPage('faculties')"><i>🏫</i> Faculties</li>
+    <li onclick="showPage('head')"><i>👑</i> Program Head</li>
+    <li onclick="showPage('achievements')"><i>🏆</i> Achievements</li>
+    <li onclick="showPage('logo')"><i>🎯</i> Logo</li>
+    <li onclick="showPage('about')"><i>ℹ️</i> About</li>
+
+    <li onclick="logout()"><i>🚪</i> Logout</li>
+</ul>
+
     </div>
 
     <div class="main">
@@ -53,39 +57,133 @@
         
      <!-- First Year -->
 <div id="firstYearPage" class="page" style="display:none;">
-    <h2>First Year Instructor</h2>
-    <p>Information about First Year instructors goes here.</p>
+    <h2>First Year Instructors</h2>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/teacher1.jpg">
+            <h3>Prof. Maria Santos</h3>
+            <p>Teaches: Introduction to Computing</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/teacher2.jpg">
+            <h3>Prof. John Ramirez</h3>
+            <p>Teaches: Computer Programming 1</p>
+        </div>
+
+    </div>
 </div>
+
 
 <!-- Second Year -->
 <div id="secondYearPage" class="page" style="display:none;">
-    <h2>Second Year Instructor</h2>
-    <p>Information about Second Year instructors goes here.</p>
+    <h2>Second Year Instructors</h2>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/teacher3.jpg">
+            <h3>Prof. Angela Cruz</h3>
+            <p>Teaches: Data Structures & Algorithms</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/teacher4.jpg">
+            <h3>Prof. Ronald Reyes</h3>
+            <p>Teaches: Database Management Systems</p>
+        </div>
+
+    </div>
 </div>
+
 
 <!-- Third Year -->
 <div id="thirdYearPage" class="page" style="display:none;">
-    <h2>Third Year Instructor</h2>
-    <p>Information about Third Year instructors goes here.</p>
+    <h2>Third Year Instructors</h2>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/teacher5.jpg">
+            <h3>Prof. Liza Mendoza</h3>
+            <p>Teaches: Web Development</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/teacher6.jpg">
+            <h3>Prof. Daniel Flores</h3>
+            <p>Teaches: Networking Administration</p>
+        </div>
+
+    </div>
 </div>
 
 <!-- Fourth Year -->
 <div id="fourthYearPage" class="page" style="display:none;">
-    <h2>Fourth Year Instructor</h2>
-    <p>Information about Fourth Year instructors goes here.</p>
+    <h2>Fourth Year Instructors</h2>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/teacher7.jpg">
+            <h3>Prof. Elaine Tan</h3>
+            <p>Teaches: Capstone Project</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/teacher8.jpg">
+            <h3>Prof. Michael Dela Cruz</h3>
+            <p>Teaches: Systems Integration & Architecture</p>
+        </div>
+
+    </div>
 </div>
 
 <!-- Faculties -->
 <div id="facultiesPage" class="page" style="display:none;">
-    <h2>Faculties</h2>
-    <p>List of all IT Faculty members.</p>
+    <h2>Faculty Members</h2>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/fac1.jpg">
+            <h3>Dr. Vincent Ramos</h3>
+            <p>Faculty – Computer Science</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/fac2.jpg">
+            <h3>Prof. Diana Quinto</h3>
+            <p>Faculty – Information Technology</p>
+        </div>
+
+        <div class="instructor-card">
+            <img src="img/fac3.jpg">
+            <h3>Prof. Adrian Gomez</h3>
+            <p>Faculty – Information Systems</p>
+        </div>
+
+    </div>
 </div>
+
 
 <!-- Program Head -->
 <div id="headPage" class="page" style="display:none;">
     <h2>Program Head</h2>
-    <p>Details of the IT Program Head.</p>
+
+    <div class="instructor-container">
+
+        <div class="instructor-card">
+            <img src="img/head.jpg">
+            <h3>Dr. Cynthia Villanueva</h3>
+            <p>Head of the Information Technology Program</p>
+        </div>
+
+    </div>
 </div>
+
 
 <!-- Achievements (already added earlier) -->
 <div id="achievementsPage" class="page" style="display:none;">
@@ -94,18 +192,30 @@
 </div>
 
 <!-- Logo -->
-     <div id="logoPage" class="page" style="display:none;">
-    <h2>Department Logo</h2>
-    <p>You can insert your official logo here.</p>
-     </div>
+    <!-- Logo Page -->
+<div id="logoPage" class="page" style="display:none;">
+    <h2>Official Department Logo</h2>
+
+    <div class="logo-container">
+        <img src="img/nbsc_logo.png" alt="NBSC Logo">
+    </div>
+
+    <p class="logo-description">
+        This is the official logo of <b>Northern Bukidnon State College (NBSC)</b>, representing
+        excellence, leadership, and commitment in the field of Information Technology.
+    </p>
+</div>
+
 
 <!-- About -->
     <div id="aboutPage" class="page" style="display:none;">
-    <h2>About This System</h2>
-    <p>This is an IT Student Portal Dashboard built using HTML, CSS, and JavaScript.</p>
-    </div>
+    <h2>About This Dashboard</h2>
+    <p>
+        This IT Student Portal Dashboard provides instructors, faculty profiles,
+        achievements, and system activity tracking for students and administrators.
+    </p>
+</div>
 
-    </div>
 
     <script src="dashboard.js"></script>
 </body>
