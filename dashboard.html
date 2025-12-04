@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>IT Portal</h2>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li onclick="showPage('profile')">My Profile</li>
+            <li onclick="showPage('activity')">Activity Logs</li>
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <h1 id="pageTitle">Dashboard</h1>
+
+        <div id="dashboardPage" class="page">
+            <p>Welcome to your Information Technology Dashboard.</p>
+            <div class="cards">
+                <div class="card">System Status: <span>Online</span></div>
+                <div class="card">User Security: <span>Protected</span></div>
+                <div class="card">Last Login: <span id="lastLogin"></span></div>
+            </div>
+        </div>
+
+        <div id="profilePage" class="page" style="display:none;">
+            <h2>My Profile</h2>
+            <p><b>Username:</b> <span id="profileUser"></span></p>
+            <p><b>Email:</b> <span id="profileEmail"></span></p>
+        </div>
+
+        <div id="activityPage" class="page" style="display:none;">
+            <h2>Activity Logs</h2>
+            <ul id="logsList"></ul>
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
