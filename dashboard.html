@@ -16,16 +16,12 @@
             <li onclick="showPage('profile')"><i>👤</i> My Profile</li>
             <li onclick="showPage('activity')"><i>📜</i> Activity Logs</li>
 
-            <li onclick="showPage('firstYear')"><i>🎓</i> First Year Instructor</li>
-            <li onclick="showPage('secondYear')"><i>🎓</i> Second Year Instructor</li>
-            <li onclick="showPage('thirdYear')"><i>🎓</i> Third Year Instructor</li>
-            <li onclick="showPage('fourthYear')"><i>🎓</i> Fourth Year Instructor</li>
-
+            <li onclick="showPage('ICSInstructor')"><i>🎓</i> ICS Instructors</li>
             <li onclick="showPage('faculties')"><i>🏫</i> Faculties</li>
             <li onclick="showPage('head')"><i>👑</i> Program Head</li>
             <li onclick="showPage('achievements')"><i>🏆</i> Achievements</li>
             <li onclick="showPage('logo')"><i>🎯</i> Logo</li>
-            <li onclick="showPage('about')"><i>ℹ️</i> About</li>
+            <li onclick="showPage('about')"><i>ℹ️</i> About Us</li>
 
             <li onclick="logout()"><i>🚪</i> Logout</li>
         </ul>
@@ -34,7 +30,7 @@
     <div class="main">
         <h1 id="pageTitle">Dashboard</h1>
 
-        <!-- Dashboard -->
+        <!-- Dashboard Page -->
         <div id="dashboardPage" class="page">
             <p>Welcome to ICS Information Technology.</p>
 
@@ -45,246 +41,144 @@
             </div>
         </div>
 
-        <!-- Profile -->
+        <!-- Profile Page -->
         <div id="profilePage" class="page" style="display:none;">
             <h2>My Profile</h2>
             <p><b>Username:</b> <span id="profileUser"></span></p>
             <p><b>Email:</b> <span id="profileEmail"></span></p>
         </div>
 
-        <!-- Activity Logs -->
+        <!-- Activity Logs Page -->
         <div id="activityPage" class="page" style="display:none;">
             <h2>Activity Logs</h2>
             <ul id="logsList"></ul>
         </div>
 
-        <!-- First Year -->
-        <div id="firstYearPage" class="page" style="display:none;">
-            <h2>First Year Instructors</h2>
+        <!-- ICS INSTRUCTOR PAGE -->
+        <div id="ICSInstructorPage" class="page" style="display:none;">
+            <h2>ICS Instructors</h2>
             <div class="instructor-container">
 
+                <!-- All instructor cards (unchanged) -->
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
-                    <h3>Prof.  Nino T. Baran</h3>
-                    <p>Teaches: Introduction to Computing (with IT Fundamentals)</p>
+                    <h3>Prof.Nino T. Baran</h3>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
                     <img src="img/teacher2.jpg">
                     <h3>Prof. Cristine Sagaosao</h3>
-                    <p>Teaches: Fundamentals of Programming 1</p>
+                    <p>Instructor</p>
                 </div>
-                
+
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>John Mark Liwat</h3>
-                    <p>Teaches: Discrete Mathematics</p>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Loisel Baculio Buelban</h3>
-                    <p>Teaches: Introduction to Collegiate Education</p>
+                    <p>Instructor</p>
                 </div>
 
+                
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Mary Claire T. Cahatian</h3>
-                    <p>Teaches: Understanding the Self</p>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Ralph A. Bagotsay</h3>
-                    <p>Teaches: Civic Welfare Training Service 1 (CWTS)</p>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Cherry Mar T. Tutica</h3>
-                    <p>Teaches: Movement Competency Training (MCT)</p>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Glochelle D. Dumayao</h3>
-                    <p>Teaches: Return Service System 1</p>
+                    <p>Instructor</p>
                 </div>
 
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/cha.png">
+                    <h3>Prof. Charlene O. Bulahan</h3>
+                    <p>Instructor</p>
+                </div>
+
+                <div class="instructor-card">
+                    <img src="img/lara.png">
+                    <h3>Prof. Mahaliah Luz O. Lara</h3>
+                    <p>Instructor</p>
+                </div>
+
+                <div class="instructor-card">
+                    <img src="img/faisah.png">
                     <h3>Prof. Faisah S. Bacarat</h3>
-                    <p>Teaches: Human Computer Interaction</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                <div class="instructor-card">
+                    <img src="img/marchilyn.png">
                     <h3>Prof. Marchilyn A. Abunda</h3>
-                    <p>Teaches: Fundamentals of Programming 2 </p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                <div class="instructor-card">
+                    <img src="img/partos.png">
                     <h3>Prof. Roland Justine M. Partos</h3>
-                    <p>Teaches: Quantitative Methods</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                <div class="instructor-card">
+                    <img src="img/mancao.png">
                     <h3>Prof. Ronald O. Mancao</h3>
-                    <p>Teaches: Platform Technologies</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
+                <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Ralph A. Bagotsay</h3>
-                    <p>Teaches: Readings in Philippine History</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
+                <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Anthony Sanchez</h3>
-                    <p>Teaches: Fitness Training</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
+                <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Genirose B. Calambro</h3>
-                    <p>Teaches: Civic Welfare Training Service 2</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
+                <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Mary Claire T. Cahatian</h3>
-                    <p>Teaches: Personality Development</p>
+                    <p>Instructor</p>
                 </div>
 
-                 <div class="instructor-card">
+                <div class="instructor-card">
                     <img src="img/teacher1.jpg">
                     <h3>Prof. Alvan Gomez</h3>
-                    <p>Teaches: Return Service System 2</p>
-                </div>
-
-
-            </div>
-        </div>
-
-        <!-- Second Year -->
-        <div id="secondYearPage" class="page" style="display:none;">
-            <h2>Second Year Instructors</h2>
-
-            <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Marchilyn A. Abunda</h3>
-                    <p>Teaches: Data Structures and Algorithm</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Cliff Amadeus F. Evangelio </h3>
-                    <p>Teaches: Object Oriented Programming</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Ronald O. Mancao</h3>
-                    <p>Teaches: Fundamentals of Networking</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Mona E. Lacsa</h3>
-                    <p>Teaches: Elective 1 (Web Systems and Technologies)</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Cliff Amadeus F. Evangelio</h3>
-                    <p>Teaches: Event Driven Programming</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Sheila Mae M. Orozco</h3>
-                    <p>Teaches: Multimedia Systems Development</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Johndel M. Remon</h3>
-                    <p>Teaches: Contemporary World</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Rolan Mancha</h3>
-                    <p>Teaches: Dance</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. Genevieve Marie E. Bolanio</h3>
-                    <p>Teaches: Critical Literacy</p>
-                </div>
-
-                 <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher3.jpg">
-                    <h3>Prof. TBA</h3>
-                    <p>Teaches: Return Service System 3</p>
+                    <p>Instructor</p>
                 </div>
 
             </div>
         </div>
 
-        
-        <div id="thirdYearPage" class="page" style="display:none;">
-            <h2>Third Year Instructors</h2>
-
-            <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher5.jpg">
-                    <h3>Prof. Liza Mendoza</h3>
-                    <p>Teaches: Web Development</p>
-                </div>
-
-                <div class="instructor-card">
-                    <img src="img/teacher6.jpg">
-                    <h3>Prof. Daniel Flores</h3>
-                    <p>Teaches: Networking Administration</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Fourth Year -->
-        <div id="fourthYearPage" class="page" style="display:none;">
-            <h2>Fourth Year Instructors</h2>
-
-            <div class="instructor-container">
-                <div class="instructor-card">
-                    <img src="img/teacher7.jpg">
-                    <h3>Prof. Elaine Tan</h3>
-                    <p>Teaches: Capstone Project</p>
-                </div>
-
-                <div class="instructor-card">
-                    <img src="img/teacher8.jpg">
-                    <h3>Prof. Michael Dela Cruz</h3>
-                    <p>Teaches: Systems Integration & Architecture</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Faculties -->
+        <!-- Faculties Page -->
         <div id="facultiesPage" class="page" style="display:none;">
             <h2>Faculty Members</h2>
 
@@ -309,19 +203,19 @@
             </div>
         </div>
 
-        <!-- Program Head -->
+        <!-- Program Head Page -->
         <div id="headPage" class="page" style="display:none;">
             <h2>Program Head</h2>
             <div class="instructor-container">
                 <div class="instructor-card">
-                    <img src="img/head.jpg">
-                    <h3>Dr. Cynthia Villanueva</h3>
+                    <img src="img/shiela.png">
+                    <h3>Shiela Mae M. Orozco</h3>
                     <p>Head of the Information Technology Program</p>
                 </div>
             </div>
         </div>
 
-        <!-- Achievements -->
+        <!-- Achievements Page -->
         <div id="achievementsPage" class="page" style="display:none;">
             <h2>Achievements</h2>
             <div id="achievementsList" class="achievements"></div>
@@ -332,25 +226,42 @@
             <h2>Official Department Logo</h2>
 
             <div class="logo-container">
-                <img src="img/nbsc_logo.png" alt="NBSC Logo">
+                <img src="img/ICSlogo.png" alt="NBSC Logo">
             </div>
 
             <p class="logo-description">
-                This is the official logo of <b>Northern Bukidnon State College (NBSC)</b>, representing
-                excellence, leadership, and commitment in the field of Information Technology.
-            </p>
+                This is the official logo of <b>Institute of Computer Science (ICS)</b>, The shield is divided into four quadrants, each representing technical specialized skills, and aims to deliver to the students. The upper left quadrant symbolizes prgramming , depicted by the binary code as the machine language and a coding symbol. The upper right highlights the Internet of Things (IoT) The lower right showcases Multimedia, visualized with film strips, a play icon, and a camera. At the center, the ICS acronym is embedded in a microchip symbolizing the brain of the computer and the central role of computing in all these areas.        </p>
         </div>
 
-        <!-- About -->
         <div id="aboutPage" class="page" style="display:none;">
-            <h2>About This Dashboard</h2>
-            <p>
-                This IT Student Portal Dashboard provides instructors, faculty profiles,
-                achievements, and system activity tracking for students and administrators.
-            </p>
-        </div>
+    <h2>About This Dashboard</h2>
+    <p>
+        This IT Student Portal Dashboard provides instructors, faculty profiles,
+        achievements, and system activity tracking for students and administrators.
+    </p>
 
+    <h3 style="color:#4da3ff; margin-top:25px; display:flex; align-items:center; gap:10px;">
+        🌟 Vision
+    </h3>
+    <p style="margin-left:30px;">
+        A recognized institution for inclusive, culturally responsive, and sustainable higher education.
+    </p>
+
+    <h3 style="color:#4da3ff; margin-top:25px; display:flex; align-items:center; gap:10px;">
+        🎯 Mission
+    </h3>
+    <p style="margin-left:30px;">
+        Northern Bukidnon State College advances excellence in teaching, innovative research, 
+        and impactful community service through strategic partnerships, and inclusive and equitable 
+        education, empowering transformative development in Bukidnon and Region X.
+    </p>
+</div>
     </div>
+  
+      </section>
+<footer class="footer">
+    ©2025 Website created by <strong>G-9 Adik Group</strong>
+</footer>
 
     <!-- Scroll to Top Button -->
     <button id="scrollTopBtn" onclick="scrollToTop()">▲</button>

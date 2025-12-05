@@ -177,3 +177,22 @@ h1 {
         width: 100%;
     }
 }
+/* ==== INSTRUCTOR CONTAINER FIX (NO OTHER CHANGES) ==== */
+.instructor-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;    /* Centers all cards */
+}
+
+.instructor-card img {
+    width: 180px;               /* Perfect uniform size */
+    height: 180px;              /* Square shape */
+    object-fit: cover;          /* Keeps faces centered */
+    border-radius: 10px;
+}
+
+.instructor-card {
+    width: 200px;               /* Keeps layout consistent */
+    text-align: center;
+}
