@@ -1,3 +1,138 @@
+/* ============================
+      DASHBOARD HEADER & WIDGETS
+   ============================ */
+
+/* Dashboard Header */
+.dashboard-header {
+    background: linear-gradient(135deg, #0A4D68, #088395);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.dashboard-header p {
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+/* Widgets */
+.dashboard-widgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.widget {
+    background: var(--card-color);
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.2s ease;
+    color: var(--text-color);
+}
+
+.widget:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 16px rgba(0,0,0,0.15);
+}
+
+.widget i {
+    font-size: 40px;
+    color: var(--active-color);
+    margin-bottom: 10px;
+}
+
+.widget h3 {
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+/* Profile Card */
+.profile-card {
+    max-width: 700px;
+    margin: 20px auto;
+    background: var(--card-color); /* Corrected: Using var for dark mode support */
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    overflow: hidden;
+    color: var(--text-color); /* Corrected: Using var for dark mode support */
+}
+
+/* Banner */
+.profile-banner {
+    background: linear-gradient(135deg, #3A8891, #0F4C75);
+    height: 150px;
+    position: relative;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid white;
+}
+
+/* Info Section */
+.profile-info {
+    padding: 80px 30px 40px;
+    text-align: center;
+}
+
+.info-grid {
+    margin-top: 20px;
+    display: grid;
+    gap: 18px;
+}
+
+.info-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 16px;
+    background: var(--sidebar-color); /* Corrected: Using var for dark mode support */
+    padding: 12px;
+    border-radius: 10px;
+    color: var(--text-color); /* Corrected: Using var for dark mode support */
+}
+
+.info-item i {
+    font-size: 20px;
+    color: var(--active-color); /* Corrected: Using var for dark mode support */
+}
+
+/* Button */
+.profile-edit-btn {
+    margin-top: 25px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-edit-btn:hover {
+    background: var(--accent-hover);
+}
+/* *** DUPLICATE CODE REMOVED FROM HERE *** */
+
 /* ==== GLOBAL ==== */
 :root {
     --bg-color: #0a0f24;
@@ -48,7 +183,7 @@ body {
     transition: 0.3s ease;
 }
 
-.sidebar ul li:hover, 
+.sidebar ul li:hover,
 .sidebar ul li.active {
     background: var(--active-color);
 }
@@ -67,8 +202,8 @@ body {
     object-fit: contain;
     border-radius: 12px;
     padding: 10px;
-    background: white;
-    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    background: var(--card-color);
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
 }
 
 .logo-description {
@@ -82,6 +217,8 @@ body {
 .main {
     margin-left: 230px;
     padding: 20px;
+    /* Added flex-grow to ensure it takes up the rest of the space */
+    flex-grow: 1;
 }
 
 h1 {
@@ -177,22 +314,28 @@ h1 {
         width: 100%;
     }
 }
+
 /* ==== INSTRUCTOR CONTAINER FIX (NO OTHER CHANGES) ==== */
 .instructor-container {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-    justify-content: center;    /* Centers all cards */
+    justify-content: center;
 }
 
 .instructor-card img {
-    width: 180px;               /* Perfect uniform size */
-    height: 180px;              /* Square shape */
-    object-fit: cover;          /* Keeps faces centered */
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
     border-radius: 10px;
 }
 
 .instructor-card {
-    width: 200px;               /* Keeps layout consistent */
+    width: 200px;
     text-align: center;
+    background: var(--card-color);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    color: var(--text-color);
 }

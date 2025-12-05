@@ -3,297 +3,362 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Dashboard</title>
+    <title>IT Portal Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
 
-    <div class="sidebar">
-        <h2>IT Portal</h2>
+    <aside class="sidebar"> <h2>IT Portal</h2>
 
-        <ul>
-            <li onclick="showPage('dashboard')"><i>📊</i> Dashboard</li>
-            <li onclick="showPage('profile')"><i>👤</i> My Profile</li>
-            <li onclick="showPage('activity')"><i>📜</i> Activity Logs</li>
+        <nav> <ul>
+                <li id="menu-dashboard" class="active" onclick="showPage('dashboard')"><i>📊</i> Dashboard</li>
+                <li id="menu-profile" onclick="showPage('profile')"><i>👤</i> My Profile</li>
+                <li id="menu-activity" onclick="showPage('activity')"><i>📜</i> Activity Logs</li>
+                <li id="menu-ICSInstructor" onclick="showPage('ICSInstructor')"><i>🎓</i> ICS Instructors</li>
+                <li id="menu-faculties" onclick="showPage('faculties')"><i>🏫</i> Faculties</li>
+                <li id="menu-head" onclick="showPage('head')"><i>👑</i> Program Head</li>
+                <li id="menu-achievements" onclick="showPage('achievements')"><i>🏆</i> Achievements</li>
+                <li id="menu-logo" onclick="showPage('logo')"><i>🎯</i> Logo</li>
+                <li id="menu-about" onclick="showPage('about')"><i>ℹ️</i> About Us</li>
+                <li onclick="logout()"><i>🚪</i> Logout</li>
+            </ul>
+        </nav>
+    </aside>
 
-            <li onclick="showPage('ICSInstructor')"><i>🎓</i> ICS Instructors</li>
-            <li onclick="showPage('faculties')"><i>🏫</i> Faculties</li>
-            <li onclick="showPage('head')"><i>👑</i> Program Head</li>
-            <li onclick="showPage('achievements')"><i>🏆</i> Achievements</li>
-            <li onclick="showPage('logo')"><i>🎯</i> Logo</li>
-            <li onclick="showPage('about')"><i>ℹ️</i> About Us</li>
+    <main class="main"> <h1 id="pageTitle">Dashboard</h1>
 
-            <li onclick="logout()"><i>🚪</i> Logout</li>
-        </ul>
-    </div>
+        <section id="dashboard" class="page active"> 
+            <div class="dashboard-header">
+                <h1><i class="fas fa-chart-line"></i> IT Portal Dashboard</h1>
+                <p>Welcome to the IT Program Information Center</p>
+            </div>
 
-    <div class="main">
-        <h1 id="pageTitle">Dashboard</h1>
-
-      <!-- Dashboard Page -->
-<div id="dashboardPage" class="page active">
-
-    <div class="dashboard-header">
-        <h1><i class="fas fa-chart-line"></i> IT Portal Dashboard</h1>
-        <p>Welcome to the IT Program Information Center</p>
-    </div>
-
-    <div class="dashboard-widgets">
-
-        <div class="widget">
-            <i class="fas fa-users"></i>
-            <h3>Total Instructors</h3>
-            <p>24</p>
-        </div>
-
-        <div class="widget">
-            <i class="fas fa-building"></i>
-            <h3>Programs</h3>
-            <p>2</p>
-        </div>
-
-        <div class="widget">
-            <i class="fas fa-graduation-cap"></i>
-            <h3>Students</h3>
-            <p>600+</p>
-        </div>
-
-        <div class="widget">
-            <i class="fas fa-star"></i>
-            <h3>Achievements</h3>
-            <p>15</p>
-        </div>
-
-    </div>
-
-</div>
+            <div class="dashboard-widgets">
+                <div class="widget">
+                    <i class="fas fa-users"></i>
+                    <h3>Total Instructors</h3>
+                    <p>24</p>
+                </div>
+                <div class="widget">
+                    <i class="fas fa-building"></i>
+                    <h3>Programs</h3>
+                    <p>2</p>
+                </div>
+                <div class="widget">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Students</h3>
+                    <p>600+</p>
+                </div>
+                <div class="widget">
+                    <i class="fas fa-star"></i>
+                    <h3>Achievements</h3>
+                    <p>15</p>
+                </div>
+            </div>
+        </section>
 
 
-        <!-- Profile Page -->
-        <div id="profilePage" class="page" style="display:none;">
-            <h2>My Profile</h2>
-            <p><b>Username:</b> <span id="profileUser"></span></p>
-            <p><b>Email:</b> <span id="profileEmail"></span></p>
-        </div>
+        <section id="profile" class="page">
+            <div class="profile-card">
+                <div class="profile-banner">
+                    <img src="your-profile-picture.jpg" alt="User Profile Picture" class="profile-img">
+                </div>
 
-        <!-- Activity Logs Page -->
-        <div id="activityPage" class="page" style="display:none;">
+                <div class="profile-info">
+                    <h2><i class="fas fa-user-circle"></i> My Profile</h2>
+
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-id-badge"></i>
+                            <span>Name: **Student User**</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: **example@gmail.com**</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-school"></i>
+                            <span>Program: **BS Information Technology**</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>Year: **1st Year**</span>
+                        </div>
+                    </div>
+
+                    <button class="profile-edit-btn">
+                        <i class="fas fa-edit"></i> Edit Profile
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="activity" class="page"> 
             <h2>Activity Logs</h2>
-            <ul id="logsList"></ul>
-        </div>
+            <ul id="logsList">
+                <li>[12:00 PM] User logged in.</li>
+                <li>[12:05 PM] Accessed Profile page.</li>
+            </ul>
+        </section>
 
-        <!-- ICS INSTRUCTOR PAGE -->
-        <div id="ICSInstructorPage" class="page" style="display:none;">
+        <section id="ICSInstructor" class="page">
             <h2>ICS Instructors</h2>
             <div class="instructor-container">
 
-                <!-- All instructor cards (unchanged) -->
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
-                    <h3>Prof.Nino T. Baran</h3>
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Nino T. Baran">
+                    <h3>Prof. Nino T. Baran</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/cristine.png">
+                    <img src="img/cristine.png" alt="Profile of Prof. Cristine Sagaosao">
                     <h3>Prof. Cristine Sagaosao</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of John Mark Liwat">
                     <h3>John Mark Liwat</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Loisel Baculio Buelban">
                     <h3>Prof. Loisel Baculio Buelban</h3>
                     <p>Instructor</p>
                 </div>
-
-                
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Mary Claire T. Cahatian">
                     <h3>Prof. Mary Claire T. Cahatian</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Ralph A. Bagotsay">
                     <h3>Prof. Ralph A. Bagotsay</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Cherry Mar T. Tutica">
                     <h3>Prof. Cherry Mar T. Tutica</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Glochelle D. Dumayao">
                     <h3>Prof. Glochelle D. Dumayao</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/cha.png">
+                    <img src="img/cha.png" alt="Profile of Prof. Charlene O. Bulahan">
                     <h3>Prof. Charlene O. Bulahan</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/lara.png">
+                    <img src="img/lara.png" alt="Profile of Prof. Mahaliah Luz O. Lara">
                     <h3>Prof. Mahaliah Luz O. Lara</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/faisah.png">
+                    <img src="img/faisah.png" alt="Profile of Prof. Faisah S. Bacarat">
                     <h3>Prof. Faisah S. Bacarat</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/marchilyn.png">
+                    <img src="img/marchilyn.png" alt="Profile of Prof. Marchilyn A. Abunda">
                     <h3>Prof. Marchilyn A. Abunda</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/partos.png">
+                    <img src="img/partos.png" alt="Profile of Prof. Roland Justine M. Partos">
                     <h3>Prof. Roland Justine M. Partos</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/mancao.png">
+                    <img src="img/mancao.png" alt="Profile of Prof. Ronald O. Mancao">
                     <h3>Prof. Ronald O. Mancao</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Ralph A. Bagotsay">
                     <h3>Prof. Ralph A. Bagotsay</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Anthony Sanchez">
                     <h3>Prof. Anthony Sanchez</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Genirose B. Calambro">
                     <h3>Prof. Genirose B. Calambro</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Mary Claire T. Cahatian">
                     <h3>Prof. Mary Claire T. Cahatian</h3>
                     <p>Instructor</p>
                 </div>
-
                 <div class="instructor-card">
-                    <img src="img/teacher1.jpg">
+                    <img src="img/teacher1.jpg" alt="Profile of Prof. Alvan Gomez">
                     <h3>Prof. Alvan Gomez</h3>
                     <p>Instructor</p>
                 </div>
 
             </div>
-        </div>
+        </section>
 
-        <!-- Faculties Page -->
-        <div id="facultiesPage" class="page" style="display:none;">
+        <section id="faculties" class="page">
             <h2>Faculty Members</h2>
 
             <div class="instructor-container">
                 <div class="instructor-card">
-                    <img src="img/fac1.jpg">
+                    <img src="img/fac1.jpg" alt="Profile of Dr. Vincent Ramos">
                     <h3>Dr. Vincent Ramos</h3>
                     <p>Faculty – Computer Science</p>
                 </div>
 
                 <div class="instructor-card">
-                    <img src="img/fac2.jpg">
+                    <img src="img/fac2.jpg" alt="Profile of Prof. Diana Quinto">
                     <h3>Prof. Diana Quinto</h3>
                     <p>Faculty – Information Technology</p>
                 </div>
 
                 <div class="instructor-card">
-                    <img src="img/fac3.jpg">
+                    <img src="img/fac3.jpg" alt="Profile of Prof. Adrian Gomez">
                     <h3>Prof. Adrian Gomez</h3>
                     <p>Faculty – Information Systems</p>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Program Head Page -->
-        <div id="headPage" class="page" style="display:none;">
+        <section id="head" class="page">
             <h2>Program Head</h2>
             <div class="instructor-container">
                 <div class="instructor-card">
-                    <img src="img/shiela.png">
+                    <img src="img/shiela.png" alt="Profile of Shiela Mae M. Orozco">
                     <h3>Shiela Mae M. Orozco</h3>
                     <p>Head of the Information Technology Program</p>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Achievements Page -->
-        <div id="achievementsPage" class="page" style="display:none;">
+        <section id="achievements" class="page">
             <h2>Achievements</h2>
-            <div id="achievementsList" class="achievements"></div>
-        </div>
+            <div id="achievementsList" class="achievements">
+                 <p>No recent achievements to display.</p>
+            </div>
+        </section>
 
-        <!-- Logo Page -->
-        <div id="logoPage" class="page" style="display:none;">
+        <section id="logo" class="page">
             <h2>Official Department Logo</h2>
 
             <div class="logo-container">
-                <img src="img/ICSlogo.png" alt="NBSC Logo">
+                <img src="img/ICSlogo.png" alt="Official Logo of the Institute of Computer Science (ICS)">
             </div>
 
             <p class="logo-description">
-                This is the official logo of <b>Institute of Computer Science (ICS)</b>, The shield is divided into four quadrants, each representing technical specialized skills, and aims to deliver to the students. The upper left quadrant symbolizes prgramming , depicted by the binary code as the machine language and a coding symbol. The upper right highlights the Internet of Things (IoT) The lower right showcases Multimedia, visualized with film strips, a play icon, and a camera. At the center, the ICS acronym is embedded in a microchip symbolizing the brain of the computer and the central role of computing in all these areas.        </p>
-        </div>
+                This is the official logo of <b>Institute of Computer Science (ICS)</b>. The shield is divided into four quadrants, each representing technical specialized skills, and aims to deliver to the students. The upper left quadrant symbolizes programming, depicted by the binary code as the machine language and a coding symbol. The upper right highlights the Internet of Things (IoT). The lower right showcases Multimedia, visualized with film strips, a play icon, and a camera. At the center, the ICS acronym is embedded in a microchip symbolizing the brain of the computer and the central role of computing in all these areas.
+            </p>
+        </section>
 
-        <div id="aboutPage" class="page" style="display:none;">
-    <h2>About This Dashboard</h2>
-    <p>
-        This IT Student Portal Dashboard provides instructors, faculty profiles,
-        achievements, and system activity tracking for students and administrators.
-    </p>
+        <section id="about" class="page">
+            <h2>About This Dashboard</h2>
+            <p>
+                This IT Student Portal Dashboard provides instructors, faculty profiles,
+                achievements, and system activity tracking for students and administrators.
+            </p>
 
-    <h3 style="color:#4da3ff; margin-top:25px; display:flex; align-items:center; gap:10px;">
-        🌟 Vision
-    </h3>
-    <p style="margin-left:30px;">
-        A recognized institution for inclusive, culturally responsive, and sustainable higher education.
-    </p>
+            <h3 class="vision-heading"> 🌟 Vision
+            </h3>
+            <p class="vision-text"> A recognized institution for inclusive, culturally responsive, and sustainable higher education.
+            </p>
 
-    <h3 style="color:#4da3ff; margin-top:25px; display:flex; align-items:center; gap:10px;">
-        🎯 Mission
-    </h3>
-    <p style="margin-left:30px;">
-        Northern Bukidnon State College advances excellence in teaching, innovative research, 
-        and impactful community service through strategic partnerships, and inclusive and equitable 
-        education, empowering transformative development in Bukidnon and Region X.
-    </p>
-</div>
-    </div>
-  
-      </section>
-<footer class="footer">
-    ©2025 Website created by <strong>G-9 Adik Group</strong>
-</footer>
+            <h3 class="mission-heading"> 🎯 Mission
+            </h3>
+            <p class="mission-text"> Northern Bukidnon State College advances excellence in teaching, innovative research,
+                and impactful community service through strategic partnerships, and inclusive and equitable
+                education, empowering transformative development in Bukidnon and Region X.
+            </p>
+        </section>
+        
+    </main>
+ 
+    <footer class="footer">
+        ©2025 Website created by <strong>G-9 Adik Group</strong>
+    </footer>
 
-    <!-- Scroll to Top Button -->
     <button id="scrollTopBtn" onclick="scrollToTop()">▲</button>
 
     <script src="dashboard.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize dashboard (set dashboard as active page)
+            showPage('dashboard');
+            
+            // Check scroll position to show/hide the scroll-to-top button
+            window.onscroll = function() {
+                toggleScrollTopButton();
+            };
+        });
+        
+        // Function to handle page switching
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            const menuItems = document.querySelectorAll('.sidebar ul li');
+            const pageTitle = document.getElementById('pageTitle');
+
+            // Hide all pages
+            pages.forEach(page => {
+                page.style.display = 'none';
+                page.classList.remove('active');
+            });
+
+            // Remove active class from all menu items
+            menuItems.forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Show the selected page
+            const activePage = document.getElementById(pageId);
+            if (activePage) {
+                activePage.style.display = 'block';
+                activePage.classList.add('active');
+                
+                // Update the main header title
+                const titleText = document.getElementById('menu-' + pageId)?.textContent.trim() || pageId.charAt(0).toUpperCase() + pageId.slice(1);
+                pageTitle.textContent = titleText;
+            }
+
+            // Set the corresponding sidebar item as active
+            const activeMenuItem = document.getElementById('menu-' + pageId);
+            if (activeMenuItem) {
+                activeMenuItem.classList.add('active');
+            }
+            
+            // Scroll to the top of the main content area for better user experience
+            document.querySelector('.main').scrollTop = 0;
+        }
+
+        // Function to scroll to top
+        function scrollToTop() {
+            document.body.scrollTop = 0; // For Safari
+            document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+        }
+
+        // Function to show/hide the scroll-to-top button
+        function toggleScrollTopButton() {
+            const btn = document.getElementById("scrollTopBtn");
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btn.style.display = "block";
+            } else {
+                btn.style.display = "none";
+            }
+        }
+
+        // Simple logout function
+        function logout() {
+            alert('Logging out...');
+        }
+    </script>
 </body>
 </html>
